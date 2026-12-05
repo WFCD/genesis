@@ -1,3 +1,10 @@
+## [3.2.3](https://github.com/WFCD/genesis/compare/v3.2.2...v3.2.3) (2026-12-05)
+
+
+### Bug Fixes
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#1236](https://github.com/WFCD/genesis/issues/1236)) ([4b428f5](https://github.com/WFCD/genesis/commit/4b428f5e643f6651ef545fd8f6b47fcb74ce6ee5))
+
 ## [3.2.2](https://github.com/WFCD/genesis/compare/v3.2.1...v3.2.2) (2026-11-11)
 
 
