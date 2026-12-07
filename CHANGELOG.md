@@ -1,3 +1,10 @@
+## [3.2.5](https://github.com/WFCD/genesis/compare/v3.2.4...v3.2.5) (2026-12-07)
+
+
+### Bug Fixes
+
+* bump the dependencies group with 7 updates ([#1238](https://github.com/WFCD/genesis/issues/1238)) ([117b98a](https://github.com/WFCD/genesis/commit/117b98a3358422f4d186fa5a2bfab3ef5553d5a3))
+
 ## [3.2.4](https://github.com/WFCD/genesis/compare/v3.2.3...v3.2.4) (2026-12-05)
 
 
