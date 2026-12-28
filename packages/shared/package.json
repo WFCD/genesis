@@ -10,11 +10,11 @@
     "chalk": "$chalk"
   },
   "dependencies": {
-    "@sentry/node": "^11.23.0",
+    "@sentry/node": "^11.28.0",
     "@spectacles/rest": "^0.8.3",
     "bluebird": "^3.7.2",
     "chalk": "^6.0.1",
-    "cron": "^4.4.0",
+    "cron": "^5.0.1",
     "dayjs": "^1.11.23",
     "discord.js": "^14.28.1",
     "flat-cache": "^6.1.23",
@@ -24,6 +24,6 @@
     "node-fetch": "^3.3.0",
     "numeral": "^2.0.6",
     "sql-template-strings": "^2.2.2",
-    "warframe-worldstate-data": "^3.21.1"
+    "warframe-worldstate-data": "^3.22.0"
   }
 }
